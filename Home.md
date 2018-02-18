@@ -14,4 +14,13 @@
 
 3. The submitted version of the paper (with some light copyediting) describes our evaluation methodology. ([arXiv](https://arxiv.org/abs/1802.02974))
 
-4. Download the Stopify artifact VM (which requires VirtualBox). (**[FILL]**)
+4. To reproduce the graphs in the paper, download the Stopify artifact VM (which requires VirtualBox). (**[FILL]**)
+
+## About the Artifact Virtual Machine
+
+- What is installed
+- Everything is pre-compiled and pre-stopified
+- Feel free to stopify benchmarks if you want
+- We won't help you compile to JS, but you can if you really, really want to. (You will have to install the compilers)
+- How to run the experiments in Chrome and Firefox
+- How to run the experiments in Safari, Edge, and ChromeBook
