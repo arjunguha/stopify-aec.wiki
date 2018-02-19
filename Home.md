@@ -8,7 +8,7 @@
 
 ## Getting Started
 
-1. We have a short, narrated video that demonstrates what Stopify does. ([YouTube](https://www.youtube.com/watch?v=GJWlBCgW1Cs)) **[FILL] This is the v0 Stopify demo.**
+1. We have a short, narrated video that demonstrates what Stopify does. ([YouTube](https://youtu.be/5gFHXxZrL-A)) **[FILL] This is the v0 Stopify demo.**
 
 2. The Stopify website hosts a demo. ([stopify.org](http://www.stopify.org))
 
