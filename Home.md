@@ -18,9 +18,62 @@
 
 ## About the Artifact Virtual Machine
 
-- What is installed
-- Everything is pre-compiled and pre-stopified
-- Feel free to stopify benchmarks if you want
-- We won't help you compile to JS, but you can if you really, really want to. (You will have to install the compilers)
-- How to run the experiments in Chrome and Firefox
-- How to run the experiments in Safari, Edge, and ChromeBook
+We have provided an OVA file that creates a VirtualBox VM with everything needed
+to run Stopify and its benchmarks. After launching the VM, there are two
+directories that contain the components of this artifact.
+
+- `~/Desktop/stopify-artifact/` contains Stopify's source code, an automated
+  benchmark harness, and precompiled, pre-Stopified benchmarks to reproduce the
+  evaluation section of the accepted version of the paper.
+- `~/Desktop/pyret-artifact/` contains a modified prototype of the Pyret
+  language's compiler, bootstrapped using Stopify. Both the output of this
+  compiler *and the compiler itself* are instrumented using Stopify to be
+  pausable in a Web page. This directory includes a server to locally demo this
+  Pyret+Stopify prototype in a Web programming environment.
+
+### Installed Software
+
+**Web Browsers**
+
+- Chrome 63
+- Firefox 58
+
+**R Packages**
+[FILL]
+
+### Running the Experiments
+
+The VM runs a daemon process hosting a Web interface to the benchmark evaluation
+harness at [](localhost:4997). Navigating to this page automatically invokes the
+benchmark harness, gathering results for whichever browser is being used. When
+all benchmarks have completed, generate figures by pressing the **Render
+Results** button. This button will produce Figures 2(a), 2(b), 2(c), 8, 10, and
+12 in the accepted version of the paper. Note that each browser gathers partial
+results for reproducing these figures, and the results per browser persist.
+
+### Building and Testing Stopify
+
+From the root of the Stopify repository `~/Desktop/stopify-artifact/stopify`
+
+```
+yarn install
+yarn run build
+
+cd stopify
+yarn test
+```
+
+All tests should pass.
+
+### Manually Compiling with Stopify
+
+The VM includes pre-Stopified sources of all benchmarks in the evaluation for
+your convenience. If you would like to recompile them using the Stopify
+compiler, see the **Stopify CLI** section of Stopify's
+[READEME](https://github.com/plasma-umass/Stopify/blob/master/README.md#stopify-cli).
+
+## About the Stopify Web Demo
+
+[This website](www.stopify.org) hosts a Web demo of Stopify's functionality. The
+site uses a different version of the Stopify compiler than that contained in the
+artifact VM, but is meant to demonstrate the debugging support Stopify enables.
