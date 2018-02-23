@@ -70,10 +70,10 @@ All tests should pass.
 The VM includes pre-Stopified sources of all benchmarks in the evaluation for
 your convenience. If you would like to recompile them using the Stopify
 compiler, see the **Stopify CLI** section of Stopify's
-[READEME](https://github.com/plasma-umass/Stopify/blob/master/README.md#stopify-cli).
+[README](https://github.com/plasma-umass/Stopify/blob/master/README.md#stopify-cli).
 
 ## About the Stopify Web Demo
 
-[This website](www.stopify.org) hosts a Web demo of Stopify's functionality. The
+[This website](http://www.stopify.org) hosts a Web demo of Stopify's functionality. The
 site uses a different version of the Stopify compiler than that contained in the
 artifact VM, but is meant to demonstrate the debugging support Stopify enables.
