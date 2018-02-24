@@ -8,7 +8,7 @@
 
 ## Getting Started
 
-1. We have a short, narrated video that demonstrates what Stopify does. ([YouTube](https://youtu.be/5gFHXxZrL-A)) 
+1. We have a short, narrated video that demonstrates what Stopify does. ([YouTube](https://youtu.be/5gFHXxZrL-A))
 
 2. The Stopify website hosts a demo. ([stopify.org](http://www.stopify.org))
 
@@ -41,17 +41,33 @@ directories that contain the components of this artifact.
 **R Packages**
 [FILL]
 
-### Running the Experiments
+## Running the Experiments
 
-The VM runs a daemon process hosting a Web interface to the benchmark evaluation
-harness at [](localhost:4997). Navigating to this page automatically invokes the
-benchmark harness, gathering results for whichever browser is being used. When
-all benchmarks have completed, generate figures by pressing the **Render
-Results** button. This button will produce Figures 2(a), 2(b), 2(c), 8, 10, and
-12 in the accepted version of the paper. Note that each browser gathers partial
-results for reproducing these figures, and the results per browser persist.
+The VM contains pre-compiled, pre-stopified version of the benchmarks needed
+to run the harness. To start the benchmarking server, simply run the
+`./benchmark-server.sh` in `~/Desktop`.
 
-### Building and Testing Stopify
+Once the server the server is running, navigate to [](localhost:4997).
+Navigating to this page automatically invokes the benchmark harness, gathering
+results for whichever browser is being used. When all benchmarks have
+completed, generate figures by pressing the **Render Results** button. This
+button will produce Figures 2(a), 2(b), 2(c), 8, 10, and 12 in the accepted
+version of the paper. Note that each browser gathers partial results for
+reproducing these figures, and the results per browser persist.
+
+The evaluation data is stored in a sqlite DB in the
+`./stopify-artifact/stopify/stopify/benchmarks/harness/` folder. If you want to
+do a clean run of the harness, please follow the directions in the
+[README](https://github.com/plasma-umass/stopify-aec#stopify-benchmarks) for
+the benchmarks repository.
+
+## Pyret demo
+
+**TODO**: [FILL]
+
+## Building and Testing Stopify
+
+**TODO**: Make sure chromedriver is present on the PATH.
 
 From the root of the Stopify repository `~/Desktop/stopify-artifact/stopify`
 
@@ -74,6 +90,8 @@ compiler, see the **Stopify CLI** section of Stopify's
 
 ## About the Stopify Web Demo
 
-[This website](http://www.stopify.org) hosts a Web demo of Stopify's functionality. The
-site uses a different version of the Stopify compiler than that contained in the
-artifact VM, but is meant to demonstrate the debugging support Stopify enables.
+[This website](http://www.stopify.org) hosts a Web demo of Stopify's
+functionality. The site uses a different version of the Stopify compiler than
+that contained in the artifact VM, but is meant to demonstrate the debugging
+support Stopify enables.
+
