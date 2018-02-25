@@ -63,11 +63,29 @@ the benchmarks repository.
 
 ## Pyret demo
 
-**TODO**: [FILL]
+The artifact contains Pyret's online IDE built using Stopify. The IDE
+internally uses Stopify's stack saving mechanism instead of Pyret own
+mechanism.
+
+### Running
+The VM contains a bootstrapped version of the experimental Pyret compiler.
+To run the compiler, simply execute `run-pyret.sh` shell script inside
+`~/Desktop/`. The script start off the pyret server that server the online
+IDE.
+
+Once the server is running, navigate to [](http://localhost:5000/editor) to
+run the online IDE.
+
+### Demo programs
+The artifact comes with several demo programs that showcase some of the features
+of the Pyret IDE:
+
+1. Deep stacks:
+2. Reactors:
+3. Sync loading:
+
 
 ## Building and Testing Stopify
-
-**TODO**: Make sure chromedriver is present on the PATH.
 
 From the root of the Stopify repository `~/Desktop/stopify-artifact/stopify`
 
