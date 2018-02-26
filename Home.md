@@ -14,7 +14,7 @@
 
 3. The submitted version of the paper (with some light copyediting) describes our evaluation methodology. ([arXiv](https://arxiv.org/abs/1802.02974))
 
-4. To reproduce the graphs in the paper, download the Stopify artifact VM. ([https://storage.googleapis.com/plasma-umass/stopify-artifact-v2.ova](stopify-artifact-v2.ova)).
+4. To reproduce the graphs in the paper, download the Stopify artifact VM. ([stopify-artifact-v2.ova](https://storage.googleapis.com/plasma-umass/stopify-artifact-v2.ova)).
 
 ## About the Artifact Virtual Machine
 
