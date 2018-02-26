@@ -85,8 +85,8 @@ of the Pyret IDE [**FILL**]:
 1. Deep stacks: http://localhost:5000/editor#share=1MJdh9pj1pGjtqaB8XqTwYeggPOZklDH8
 3. Sync loading: http://localhost:5000/editor#share=1HrSK4EjfnhNcPq7NPFvQ4ck5rz2GlKrp
 2. Blocking input: http://localhost:5000/editor#share=1vJK_nGmW1h2yFBgORjbNYnz9PB2xKuF1&v=5e3e157
-2. Reactors: http://localhost:5000/editor#share=1avTrPWEoCE4m4wOGGPagc9LAeQ27gtPT
-4. A large, real program: http://localhost:5000/editor#share=1kNI0tZHYhJ3gD9DRshhypkVVXsFE0O5_
+2. Animation: http://localhost:5000/editor#share=1avTrPWEoCE4m4wOGGPagc9LAeQ27gtPT
+4. A real student-facing program: http://localhost:5000/editor#share=1kNI0tZHYhJ3gD9DRshhypkVVXsFE0O5_
 
 
 ## Building and Testing Stopify
