@@ -6,109 +6,45 @@
 
 **Institutions**: University of Massachusetts Amherst, University of California San Diego, and Brown University
 
-## Getting Started
+## Quick Start
 
-1. We have a short, narrated video that demonstrates what Stopify does. ([YouTube](https://youtu.be/5gFHXxZrL-A))
+Please download the Stopify artifact Virtual Machine
+([stopify-artifact-v2.ova](https://storage.googleapis.com/plasma-umass/stopify-artifact-v2.ova)).
+Once downloaded, import and launch the VM in VirtualBox. By default, the VM is
+allocated 4GB RAM, 2 CPUs, and a 20GB disk. Feel free to alter these settings,
+but note that 4GB RAM is the minimum required to properly reproduce our
+evaluation.
 
-2. The Stopify website hosts a demo. ([stopify.org](http://www.stopify.org))
+Once the VM is launched, follow these steps to run the Stopify artifact
+evaluation.
 
-3. The submitted version of the paper (with some light copyediting) describes our evaluation methodology. ([arXiv](https://arxiv.org/abs/1802.02974))
+1. Double-click `benchmark-server.sh` on the Desktop, and choose to 'Execute in
+   Terminal'.
 
-4. To reproduce the graphs in the paper, download the Stopify artifact VM. ([stopify-artifact-v2.ova](https://storage.googleapis.com/plasma-umass/stopify-artifact-v2.ova)).
+2. Launch Chrome from the Desktop, and navigate to `localhost:4997`.
 
-## About the Artifact Virtual Machine
+- Grab some coffee. Depending on your machine, this should take roughly 6 hours.
+- Once benchmarks have completed, click 'Render Results' to generate figures in
+  the webpage.
+- Exit Chrome.
 
-We have provided an OVA file that creates a VirtualBox VM with everything needed
-to run Stopify and its benchmarks. After launching the VM, there are two
-directories that contain the components of this artifact.
+3. Launch Firefox and navigate to `localhost:4997`.
 
-- `~/Desktop/stopify-artifact/` contains Stopify's source code, an automated
-  benchmark harness, and precompiled, pre-Stopified benchmarks to reproduce the
-  evaluation section of the accepted version of the paper.
-- `~/Desktop/pyret-artifact/` contains a modified prototype of the Pyret
-  language's compiler, bootstrapped using Stopify. Both the output of this
-  compiler *and the compiler itself* are instrumented using Stopify to be
-  pausable in a Web page. This directory includes a server to locally demo this
-  Pyret+Stopify prototype in a Web programming environment.
+- Grab some more coffee. This will take longer than Chrome - roughly 8-10 hours.
+- Once benchmarks have completed, click 'Render Results' to generate figures,
+  now displaying Firefox results in addition to those from Chrome.
+- Exit Firefox.
 
-### Installed Software
+4. Kill `benchmark-server.sh`.
 
-**Web Browsers**
+5. Double-click `pyret-server.sh` on the Desktop, and choose to 'Execute in
+   Terminal'.
 
-- Chrome 63
-- Firefox 58
+6. Launch Chrome and navigate to `localhost:5001`.
 
-**R Packages**
-[FILL]
+7. *Description of CPO demo* [**FILL**]
 
-## Running the Experiments
+## More Information
 
-The VM contains pre-compiled, pre-stopified version of the benchmarks needed
-to run the harness. To start the benchmarking server, simply run the
-`./benchmark-server.sh` in `~/Desktop`.
-
-Once the server the server is running, navigate to [](localhost:4997).
-Navigating to this page automatically invokes the benchmark harness, gathering
-results for whichever browser is being used. When all benchmarks have
-completed, generate figures by pressing the **Render Results** button. This
-button will produce Figures 2(a), 2(b), 2(c), 8, 10, and 12 in the accepted
-version of the paper. Note that each browser gathers partial results for
-reproducing these figures, and the results per browser persist.
-
-The evaluation data is stored in a sqlite DB in the
-`./stopify-artifact/stopify/stopify/benchmarks/harness/` folder. If you want to
-do a clean run of the harness, please follow the directions in the
-[README](https://github.com/plasma-umass/stopify-aec#stopify-benchmarks) for
-the benchmarks repository.
-
-## Pyret demo
-
-The artifact contains Pyret's online IDE built using Stopify. The IDE
-internally uses Stopify's stack saving mechanism instead of Pyret own
-mechanism.
-
-### Running
-The VM contains a bootstrapped version of the experimental Pyret compiler.
-To run the compiler, simply execute `run-pyret.sh` shell script inside
-`~/Desktop/`. The script start off the pyret server that server the online
-IDE.
-
-Once the server is running, navigate to [](http://localhost:5000/editor) to
-run the online IDE.
-
-### Demo programs
-The artifact comes with several demo programs that showcase some of the features
-of the Pyret IDE:
-
-1. Deep stacks:
-2. Reactors:
-3. Sync loading:
-
-
-## Building and Testing Stopify
-
-From the root of the Stopify repository `~/Desktop/stopify-artifact/stopify`
-
-```
-yarn install
-yarn run build
-
-cd stopify
-yarn test
-```
-
-All tests should pass.
-
-### Manually Compiling with Stopify
-
-The VM includes pre-Stopified sources of all benchmarks in the evaluation for
-your convenience. If you would like to recompile them using the Stopify
-compiler, see the **Stopify CLI** section of Stopify's
-[README](https://github.com/plasma-umass/Stopify/blob/master/README.md#stopify-cli).
-
-## About the Stopify Web Demo
-
-[This website](http://www.stopify.org) hosts a Web demo of Stopify's
-functionality. The site uses a different version of the Stopify compiler than
-that contained in the artifact VM, but is meant to demonstrate the debugging
-support Stopify enables.
+See the [Overview](https://github.com/plasma-umass/stopify-aec/wiki/Overview)
+for more details about the artifact.
