@@ -9,7 +9,7 @@
 ## Quick Start
 
 Please download the Stopify artifact Virtual Machine
-([stopify-artifact-v2.ova](https://storage.googleapis.com/plasma-umass/stopify-artifact-v2.ova)).
+([stopify-artifact-v2.ova](https://storage.googleapis.com/plasma-umass/stopify-artifact-v2.ova)) [**TODO: update to final build**].
 Once downloaded, import and launch the VM in VirtualBox. By default, the VM is
 allocated 4GB RAM, 2 CPUs, and a 20GB disk. Feel free to alter these settings,
 but note that 4GB RAM is the minimum required to properly reproduce our
@@ -40,9 +40,7 @@ evaluation.
 5. Double-click `pyret-server.sh` on the Desktop, and choose to 'Execute in
    Terminal'.
 
-6. Launch Chrome and navigate to `localhost:5001`.
-
-7. *Description of CPO demo* [**FILL**]
+6. Launch Chrome and navigate to `localhost:5000/editor` which will open the Pyret IDE. Try out one of the [demo programs](https://github.com/plasma-umass/stopify-aec/wiki/Overview#demo-programs) or write your own pyret programs.
 
 ## More Information
 
