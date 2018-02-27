@@ -44,11 +44,12 @@ You can repeat these steps with Firefox instead of Chrome within the VM. We reco
 
 Using the VM, you will not be able to reproduce exact graphs in the paper. Here are the differences we expect you to find:
 
-1. Figure 1a: should be reproducible.
-2. Figure 1b: compares Chrome to Edge -- cannot be fully reproducible in VM.
-3. Figure 1:  compares Chrome to Edge -- cannot be fully reproducible in VM.
-4. Figure 8: can reproduce the lines for Chrome and Edge. However, the median slowdowns will be slightly higher due to cache effects.
+1. Figure 2a: should be reproducible.
+2. Figure 2b: compares Chrome to Edge -- cannot be fully reproducible in VM.
+3. Figure 2c: compares Chrome to Edge -- cannot be fully reproducible in VM.
+4. Figure 8: can reproduce the lines for Chrome and Firefox. However, the median slowdowns will be slightly higher due to cache effects.
 5. Figure 10: should be reproducible.
+6. Figure 12: can reproduce the lines for Chrome and Firefox.
 
 ## Pyret + Stopify
 
