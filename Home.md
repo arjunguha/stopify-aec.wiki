@@ -17,7 +17,7 @@
 1. Install [VirtualBox](https://www.virtualbox.org/wiki/Downloads)
 
 2. Download the Stopify artifact VM
-([stopify-artifact-v2.ova](https://storage.googleapis.com/plasma-umass/stopify-artifact-v2.ova)) [**TODO: update to final build**] and import it into VirtualBox.
+([stopify-artifact-v3.ova](https://storage.googleapis.com/plasma-umass/stopify-artifact-v3.ova)) and import it into VirtualBox.
 
 The VM is configured with 2 virtual CPUs and 4 GB RAM. (These are minimum requirements to run our benchmarks in the VM.) In addition, the VM exposes a web server on port 8080.
 
