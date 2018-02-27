@@ -80,7 +80,8 @@ the online IDE.
 
 ### Demo programs
 The artifact comes with several demo programs that showcase some of the features
-of the Pyret IDE. The `~/Desktop/pyret-example-programs` folder contains these. Once the IDE is loaded, simply copy and paste the program and hit "Run" to test them out:
+of the Pyret IDE. The `~/Desktop/pyret-example-programs` folder contains these. 
+Once the IDE is loaded, either drag-and-drop the files into the IDE or paste the program text and hit "Run" to test them out:
 
 1. **Heap bounded stacks**: Pyret supports heap bounded stacks. `triangle-recursion.arr` demonstrates this.
 3. **Synchronous loading**: Loading an external resource (such as an image) in JavaScript is an asynchronous process. Pyret is able to use Stopify primitives to synchronously load an image. `image-overlay.arr` demonstrates this.
