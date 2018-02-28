@@ -64,7 +64,7 @@ The VM includes a version of the Pyret IDE that uses Stopify. To start it:
 2. Double-click `pyret-server.sh` on the Desktop, and choose *Execute in
    Terminal*.
 
-3. Using Chrome, visit `localhost:5000/editor`. Try out one of the [demo programs](https://github.com/plasma-umass/stopify-aec/wiki/Overview#demo-programs).
+3. Using Chrome, visit `localhost:5000/editor`. Try out one of the [demo programs](https://github.com/plasma-umass/stopify-aec/wiki/Extended-Evaluation-Guide#demo-programs).
 
 This version of the Pyret IDE has a few limitations. Notably, the error messages are not very good. However, you should find the IDE responsive and that long-running program can be killed gracefully.
 
