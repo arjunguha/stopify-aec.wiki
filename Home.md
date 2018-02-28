@@ -14,6 +14,8 @@
 
 ## Artifact Setup
 
+You will need a 64-bit operating system with 8 GB RAM to run the artifact VM.
+
 1. Install [VirtualBox](https://www.virtualbox.org/wiki/Downloads)
 
 2. Download the Stopify artifact VM
