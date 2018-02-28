@@ -6,7 +6,7 @@
 
 - To reproduce the graphs in the paper, download the Stopify artifact VM and
   follow the instructions above.
-  ([stopify-artifact-v2.ova](https://storage.googleapis.com/plasma-umass/stopify-artifact-v2.ova)).
+  ([stopify-artifact-v4.ova](https://storage.googleapis.com/plasma-umass/stopify-artifact-v4.ova)).
 
 - The Stopify website hosts a demo. ([stopify.org](http://www.stopify.org))
 
