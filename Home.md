@@ -21,6 +21,8 @@ You will need a 64-bit operating system with 8 GB RAM to run the artifact VM.
 2. Download the Stopify artifact VM
 ([stopify-artifact-v4.ova](https://storage.googleapis.com/plasma-umass/stopify-artifact-v4.ova)) and import it into VirtualBox.
 
+**NOTE:** Post-deadline, we have uploaded a new VM image ([stopify-artifact-v5.ova](https://storage.googleapis.com/plasma-umass/stopify-artifact-v5.ova)) with VirtualBox guest-additions pre-installed for a nicer reviewer experience.
+
 The VM is configured with 2 virtual CPUs and 4 GB RAM. (These are minimum requirements to run our benchmarks in the VM.) In addition, the VM exposes a web server on port 8080.
 
 ## Graph Reproduction Guide
