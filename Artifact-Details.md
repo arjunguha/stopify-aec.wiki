@@ -1,56 +1,35 @@
-# Overview
+# Installed Software
 
-- We have a short, narrated video that demonstrates what Stopify does. ([YouTube](https://youtu.be/5gFHXxZrL-A))
-
-- The submitted version of the paper (with some light copyediting) describes our evaluation methodology. ([arXiv](https://arxiv.org/abs/1802.02974))
-
-- To reproduce the graphs in the paper, download the Stopify artifact VM and
-  follow the instructions above.
-  ([stopify-artifact-v4.ova](https://storage.googleapis.com/plasma-umass/stopify-artifact-v4.ova)).
-
-- The Stopify website hosts a demo. ([stopify.org](http://www.stopify.org))
-
-## About the Artifact Virtual Machine
-
-We have provided an OVA file that creates a VirtualBox VM with everything needed
-to run Stopify and its benchmarks. After launching the VM, there are two
-directories that contain the components of this artifact.
+The artifact VM has two significant directories:
 
 - `~/Desktop/stopify-artifact/` contains Stopify's source code, an automated
   benchmark harness, and precompiled, pre-Stopified benchmarks to reproduce the
   evaluation section of the accepted version of the paper.
+
 - `~/Desktop/pyret-artifact/` contains a modified prototype of the Pyret
   language's compiler, bootstrapped using Stopify. Both the output of this
   compiler *and the compiler itself* are instrumented using Stopify to be
   pausable in a Web page. This directory includes a server to locally demo this
   Pyret+Stopify prototype in a Web programming environment.
 
-### Installed Software
+The VM was Chrome 64 and Firefox 58 installed and everything needed to build Stopify from scratch.
 
-**Web Browsers**
+## Modifying Benchmarks or adding new benchmarks
 
-- Chrome 64
-- Firefox 58
+The `./stopify-artifact/stopify/stopify/benchmarks/` directory contains:
 
-## Running the Experiments
+1. All the original source programs (i.e., in 10 languages),
 
-The VM contains pre-compiled, pre-stopified version of the benchmarks needed
-to run the harness. To start the benchmarking server, simply run the
-`./benchmark-server.sh` in `~/Desktop`.
+2. The JS generated using 10 X-to-JS compilers, and
 
-Once the server is running, navigate to `localhost:4997`. Navigating to this
-page automatically invokes the benchmark harness, gathering results for
-whichever browser is being used. When all benchmarks have completed, generate
-figures by pressing the '**Render Results**' button. This button will produce
-Figures 2(a), 2(b), 2(c), 8, 10, and 12 in the accepted version of the paper.
-Note that each browser gathers partial results for reproducing these figures,
-and the results per browser persist.
+3. The stopified JS needed for benchmarking.
 
-The evaluation data is stored in a SQLite 3 database in the
-`./stopify-artifact/stopify/stopify/benchmarks/harness/` folder. If you want to
-do a clean run of the harness, please follow the directions in the
+If you make a change to Stopify, you will want to clear the database and regenerate the stopified JS. To do so,
+please follow the directions in the
 [README](https://github.com/plasma-umass/stopify-aec#stopify-benchmarks) for
 the benchmarks repository.
+
+If you want to add a new benchmark, you will need to install an X-to-JS compiler yourself. The VM is not pre-configured with each compiler. However, each language directory has a Makefile that should work once a compiler is installed.
 
 ## Running the Experiments in Microsoft Edge and Safari
 
@@ -98,21 +77,7 @@ yarn install
 yarn run build
 
 cd stopify
-yarn test
+yarn test # This will take an hour
 ```
 
 All tests should pass.
-
-### Manually Compiling with Stopify
-
-The VM includes pre-Stopified sources of all benchmarks in the evaluation for
-your convenience. If you would like to recompile them using the Stopify
-compiler, see the **Stopify CLI** section of Stopify's
-[README](https://github.com/plasma-umass/Stopify/blob/master/README.md#stopify-cli).
-
-## About the Stopify Web Demo
-
-[This website](http://www.stopify.org) hosts a Web demo of Stopify's
-functionality. The site uses a different version of the Stopify compiler than
-that contained in the artifact VM, but is meant to demonstrate the debugging
-support Stopify enables.
