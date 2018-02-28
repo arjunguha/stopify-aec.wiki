@@ -51,6 +51,8 @@ Using the VM, you will not be able to reproduce exact graphs in the paper. Here 
 5. Figure 10: should be reproducible.
 6. Figure 12: can reproduce the lines for Chrome and Firefox.
 
+The page [[Expected Results on VM]] has graphs that we generated on the VM, where the physical machine was had a Core i5-4690K processor with 16GB RAM.
+
 ## Pyret + Stopify
 
 The VM includes a version of the Pyret IDE that uses Stopify. To start it:
